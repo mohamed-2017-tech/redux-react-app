@@ -1,5 +1,5 @@
 // src/JS/Actions/actions.js
-import { ADD_ARTICLE } from "../Constants/actions-types";
+import { ADD_ARTICLE } from "../Constants/actions-Type";
 
 export const addPost = newPost => {
     return {

@@ -1,4 +1,4 @@
-import logo from './logo.svg';
+
 import './App.css';
 import CreatePost from './CreatePost';
 import PostList from './PostList';

@@ -1,12 +1,12 @@
 //src/JS/Reducers/rootReducers.js
-import { ADD_ARTICLE } from "../Constants/actions-types";
+import { ADD_ARTICLE } from "../Constants/actions-Type";
 
 const initialState = {
     posts: [
         {
             id: 1,
-            title: 'my first post',
-            content: 'my first content'
+            title: 'my first post 1',
+            content: 'my first content 1'
         }
     ]
 }
