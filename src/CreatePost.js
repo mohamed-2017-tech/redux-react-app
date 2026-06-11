@@ -1,22 +1,26 @@
 import React, { useState } from 'react'
-import { connect } from 'react-redux';
+import {  useDispatch } from 'react-redux';
 import { addPost } from './JS/Actions/actions';
 
-const mapDispatchToProps = dispatch => {
-    return {
-        addArticle: post => dispatch(addPost(post))
-    }
-}
+// const mapDispatchToProps = dispatch => {
+//     return {
+//         addArticle: post => dispatch(addPost(post))
+//     }
+// }
+
+
 const CreatePost = (props) => {
+    const dispatch = useDispatch()
     const [title, setTitle] = useState('')
     const [content, setContent] = useState('');
+
     const handleSubmit = (e) => {
         e.preventDefault()
-        props.addArticle({
+        dispatch(addPost({
             id: Date.now(),
             title,
             content
-        })
+        }))
     }
     return (
         <form onSubmit={handleSubmit}>
@@ -37,5 +41,5 @@ const CreatePost = (props) => {
         </form>
     )
 }
-
-export default connect(null, mapDispatchToProps)(CreatePost)
+export default CreatePost
+// export default connect(null, mapDispatchToProps)(CreatePost)
